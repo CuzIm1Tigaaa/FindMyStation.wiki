@@ -7,8 +7,8 @@ _**If anything is unclear please let me know!**_
 **Description:**<br/>This permission grants access to **all** permissions of this plugin
 
 **Children:**
-  - [`findmystation.utils.*`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#spectatorbypass)
-  - [`findmystation.commands.*`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#spectatorcommands)
+  - [`findmystation.utils.*`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#findmystationutils)
+  - [`findmystation.commands.*`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#findmystationcommands)
 ---
 #### `findmystation.utils.*`
 **Description:**<br/>This permission grants access to **all** bypass permissions of this plugin

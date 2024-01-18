@@ -8,7 +8,7 @@ _**If anything is unclear please let me know!**_
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 * [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
 * [`/findmystation [enable|disable]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-rgb-enabledisable)
-* [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#reload)
+* [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#reload)
 
 ***
 

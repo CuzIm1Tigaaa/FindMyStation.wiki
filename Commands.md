@@ -6,10 +6,9 @@ _**If anything is unclear please let me know!**_
 ### The default command is `/findmystation`. You can always replace it with `/fms`!
 
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
-
-* [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#spectate-player)
-* [`/findmystation [enable|disable]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#spectatecycle-start-interval-randomalphabetical)
-* [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-stop-player)
+* [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
+* [`/findmystation [enable|disable]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-rgb-enabledisable)
+* [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#reload)
 
 ***
 
@@ -37,3 +36,11 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 #### Permissions:
   - [`findmystation.command.rgb`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#)
 ---
+### /findmystation reload
+**Description:**<br/>This command will reload the config.yml
+
+#### Aliases: 
+  - `/fms rl`
+
+#### Permissions:
+  - [`findmystation.command.reload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#)

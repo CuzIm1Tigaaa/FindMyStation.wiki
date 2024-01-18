@@ -1,0 +1,39 @@
+## An overview about all `commands`
+### Here you can find any command of this plugin, including a description for parameters and a short description what this command is supposed to do. 
+_**If anything is unclear please let me know!**_
+***
+
+### The default command is `/findmystation`. You can always replace it with `/fms`!
+
+Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
+
+* [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player)
+* [`/findmystation [enable|disable]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-start-interval-randomalphabetical)
+* [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-stop-player)
+
+***
+
+### /findmystation color [Color]
+**Description:**<br/>This command lets you change the color of the highlighting. Without a color given, it will just print you your current set color
+
+#### Parameters: 
+  - `[Color]` » the new color of the highlighting. Can be a hexadecimal code `#FFFFFF` or a minecraft color code `&f`
+
+#### Aliases: 
+  - `/fms color [Color]`
+
+#### Permissions:
+  - [`findmystation.command.color`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#)
+---
+### /findmystation rgb [enable|disable]
+**Description:**<br/>This command lets you enable and disable the rgb mode. Without the parameter its toggling between the modes<br\>Requires the config value for RGB to be enabled
+
+#### Parameters: 
+  - `[enable|disable]` » whether rgb should be enabled or disabled
+
+#### Aliases: 
+  - `/fms rgb [enable|disable]`
+
+#### Permissions:
+  - [`findmystation.command.rgb`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#)
+---

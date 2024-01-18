@@ -7,8 +7,8 @@ _**If anything is unclear please let me know!**_
 
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 
-* [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player)
-* [`/findmystation [enable|disable]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-start-interval-randomalphabetical)
+* [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#spectate-player)
+* [`/findmystation [enable|disable]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#spectatecycle-start-interval-randomalphabetical)
 * [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-stop-player)
 
 ***

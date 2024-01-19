@@ -22,7 +22,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - `/fms color [Color]`
 
 #### Permissions:
-  - [`findmystation.command.color`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#)
+  - [`findmystation.command.color`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
 ---
 ### /findmystation rgb [enable|disable]
 **Description:**<br/>This command lets you enable and disable the rgb mode. Without the parameter its toggling between the modes<br\>Requires the config value for RGB to be enabled
@@ -34,7 +34,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - `/fms rgb [enable|disable]`
 
 #### Permissions:
-  - [`findmystation.command.rgb`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#)
+  - [`findmystation.command.rgb`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
 ---
 ### /findmystation reload
 **Description:**<br/>This command will reload the config.yml
@@ -43,6 +43,6 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - `/fms rl`
 
 #### Permissions:
-  - [`findmystation.command.reload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#)
+  - [`findmystation.command.reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
 
 ---

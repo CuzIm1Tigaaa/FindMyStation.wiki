@@ -32,7 +32,7 @@ Without an argument it will just tell you your current set color
   - `/fms color [Color]`
 
 #### Permissions:
-  - [`findmystation.command.color`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
+  - [`findmystation.commands.color`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
 ---
 
 ### /findmystation animation [SubCommand]
@@ -47,7 +47,7 @@ The sub commands are listed below this section!
   - `/fms animation [SubCommand]`
 
 #### Permissions:
-  - [`findmystation.command.animation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
+  - [`findmystation.commands.animation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
 
 ***
 
@@ -62,6 +62,9 @@ You can also click on the yellow names, to automatically select an animation
 
 ![animation_list_click](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/d832f1bd-e9db-4b0f-9217-541604c114d2)
 
+#### Permissions:
+  - [`findmystation.commands.listanimation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
+
 ***
 
 ### /findmystation animation select <animation>
@@ -72,7 +75,7 @@ You can also click on the yellow names, to automatically select an animation
 ![new_animation](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/70d73abe-ae1e-42ab-bba3-915d0ed6dacf)
 
 #### Permissions:
-  - [`findmystation.command.selectanimation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
+  - [`findmystation.commands.selectanimation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
 
 ***
 
@@ -96,4 +99,4 @@ You can also click on the yellow names, to automatically select an animation
   - `/fms rl`
 
 #### Permissions:
-  - [`findmystation.command.reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
+  - [`findmystation.commands.reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)

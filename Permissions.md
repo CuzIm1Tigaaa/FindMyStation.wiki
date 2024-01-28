@@ -14,9 +14,9 @@ _**If anything is unclear please let me know!**_
 ---
 
 #### `findmystation.animations.*`
-**Description:**<br/>This permission grants access to **all** animations configured in the [`colors.yml`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/colors.yml) file
+**Description:**<br/>This permission grants access to **all** animations configured in the [`animations.yml`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/animations.yml) file
 
-If you only want specific animations to be used, please use the permission `findmystation.animations.<animation>` where \<animation> is the name of the section in the [`colors.yml`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/colors.yml) file
+If you only want specific animations to be used, please use the permission `findmystation.animations.<animation>` where \<animation> is the name of the section in the [`animations.yml`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/animations.yml) file
 
 **Children:**
 - `findmystation.utils.animations`

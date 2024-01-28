@@ -7,16 +7,17 @@ _**If anything is unclear please let me know!**_
 
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 * [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
-* [`/findmystation animation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
-  * [`/findmystation animation select [animation]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
-  * [`/findmystation animation list`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
-  * [`/findmystation animation <toggle|enable|disable>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
-* [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#reload)
+* [`/findmystation animation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands/_edit#findmystation-animation)
+  * [`/findmystation animation list`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands/_edit#findmystation-animation-list)
+  * [`/findmystation animation select <animation>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands/_edit#findmystation-animation-select-)
+  * [`/findmystation animation <toggle|enable|disable>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands/_edit#findmystation-animation-enabledisabletoggle)
+* [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-reload)
 
 ***
 
 ### /findmystation color [Color]
-**Description:**<br/>This command lets you change the color of the highlighting
+**Description:**
+<br/>This command lets you change the color of the highlighting
 
 ![current_color](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/2515c59b-0dbb-427b-ba34-b675893c781e)
 
@@ -34,19 +35,58 @@ Without an argument it will just tell you your current set color
   - [`findmystation.command.color`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
 ---
 
+### /findmystation animation [SubCommand]
+**Description:**
+<br/>This command will tell you which animation you have currently selected
 
-### /findmystation rgb [enable|disable]
-**Description:**<br/>This command lets you enable and disable the rgb mode. Without the parameter its toggling between the modes<br\>Requires the config value for RGB to be enabled
+![current_animation](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/8f30d047-f13e-40fd-acc6-5040a723587f)
 
-#### Parameters: 
-  - `[enable|disable]` » whether rgb should be enabled or disabled
+The sub commands are listed below this section!
 
 #### Aliases: 
-  - `/fms rgb [enable|disable]`
+  - `/fms animation [SubCommand]`
 
 #### Permissions:
-  - [`findmystation.command.rgb`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
+  - [`findmystation.command.animation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
+
+***
+
+### /findmystation animation list
+**_SubCommand of `/findmystation animation`_**
+<br/>**Description:**
+<br/>This command will list you all available animations. Available means that either no permission is required or all required permissions are granted
+
+![animation_list](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/10cf55a8-579e-470b-9045-ec30b323dafd)
+
+You can also click on the yellow names, to automatically select an animation
+
+![animation_list_click](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/d832f1bd-e9db-4b0f-9217-541604c114d2)
+
+***
+
+### /findmystation animation select <animation>
+**_SubCommand of `/findmystation animation`_**
+<br/>**Description:**
+<br/>This command will change the animation you have selected
+
+![new_animation](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/70d73abe-ae1e-42ab-bba3-915d0ed6dacf)
+
+#### Permissions:
+  - [`findmystation.command.selectanimation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
+
+***
+
+### /findmystation animation <enable|disable|toggle>
+**_SubCommand of `/findmystation animation`_**
+<br/>**Description:**
+<br/>This command will enable/disable or toggle if animations are enabled for yourself
+
+![animation_disable](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/8e9a5e49-72aa-4c60-b2fa-1b0d48aa571f)
+
+![animation_enable](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/046ca6c9-d13f-4dca-b7c5-df5e9285175a)
+
 ---
+
 ### /findmystation reload
 **Description:**<br/>This command will reload the config.yml
 
@@ -57,5 +97,3 @@ Without an argument it will just tell you your current set color
 
 #### Permissions:
   - [`findmystation.command.reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
-
----

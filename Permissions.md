@@ -18,6 +18,10 @@ _**If anything is unclear please let me know!**_
 
 If you only want specific animations to be used, please use the permission `findmystation.animations.<animation>` where \<animation> is the name of the section in the [`colors.yml`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/colors.yml) file
 
+**Children:**
+- `findmystation.utils.animations`
+  - Allows a player to use animated highlighting. This must also be enabled in the [`config.yml`]
+
 ---
 
 #### `findmystation.commands.*`

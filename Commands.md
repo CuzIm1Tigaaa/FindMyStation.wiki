@@ -6,34 +6,14 @@ _**If anything is unclear please let me know!**_
 ### The default command is `/findmystation`. You can always replace it with `/fms`!
 
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
-* [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
 * [`/findmystation animation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-animation)
   * [`/findmystation animation list`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-animation-list)
   * [`/findmystation animation select <animation>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-animation-select-)
   * [`/findmystation animation <toggle|enable|disable>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-animation-enabledisabletoggle)
+* [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
 * [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-reload)
 
 ***
-
-### /findmystation color [Color]
-**Description:**
-<br/>This command lets you change the color of the highlighting
-
-![current_color](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/2515c59b-0dbb-427b-ba34-b675893c781e)
-
-Without an argument it will just tell you your current set color
-
-![new_color](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/b950c206-a956-42e3-8c8a-5e21ed29094c)
-
-#### Parameters: 
-  - `[Color]` » the new color of the highlighting. Can be a hexadecimal code `#FFFFFF` or a minecraft color code `&f`
-
-#### Aliases: 
-  - `/fms color [Color]`
-
-#### Permissions:
-  - [`findmystation.commands.color`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
----
 
 ### /findmystation animation [SubCommand]
 **Description:**
@@ -88,6 +68,26 @@ You can also click on the yellow names, to automatically select an animation
 
 ![animation_enable](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/046ca6c9-d13f-4dca-b7c5-df5e9285175a)
 
+---
+
+### /findmystation color [Color]
+**Description:**
+<br/>This command lets you change the color of the highlighting
+
+![current_color](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/2515c59b-0dbb-427b-ba34-b675893c781e)
+
+Without an argument it will just tell you your current set color
+
+![new_color](https://github.com/CuzIm1Tigaaa/FindMyStation/assets/59174057/b950c206-a956-42e3-8c8a-5e21ed29094c)
+
+#### Parameters: 
+  - `[Color]` » the new color of the highlighting. Can be a hexadecimal code `#FFFFFF` or a minecraft color code `&f`
+
+#### Aliases: 
+  - `/fms color [Color]`
+
+#### Permissions:
+  - [`findmystation.commands.color`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions#)
 ---
 
 ### /findmystation reload

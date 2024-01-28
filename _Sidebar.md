@@ -5,4 +5,4 @@
 * [Configurations](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Configurations)
   * [config.yml](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/config.yml)
   * [Messages](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Messages)
-  * [colors.yml](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/colors.yml)
+  * [animations.yml](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/animations.yml)

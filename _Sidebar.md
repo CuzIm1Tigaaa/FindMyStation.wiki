@@ -1,4 +1,7 @@
 * [Introduction](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Home)
 * [Commands](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands)
 * [Permission](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions)
-* [Configuration](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Configuration)
+* [Configurations](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Configurations)
+  * [config.yml](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/config.yml)
+  * [Messages](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Messages)
+  * [colors.yml](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/colors.yml)

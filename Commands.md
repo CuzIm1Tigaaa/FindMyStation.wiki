@@ -1,4 +1,4 @@
-## An overview about all `commands`
+## An overview about all `Commands`
 ### Here you can find any command of this plugin, including a description for parameters and a short description what this command is supposed to do. 
 _**If anything is unclear please let me know!**_
 ***

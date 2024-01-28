@@ -5,8 +5,9 @@
 
 ---
 
-* [Commands](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands)
-* [Permission](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions)
+* [General Information](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Information)
+* [Command Overview](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands)
+* [Permission Overview](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Permissions)
 * [Configurations](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Configurations)
   * [config.yml](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/config.yml)
   * [Messages](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Messages)

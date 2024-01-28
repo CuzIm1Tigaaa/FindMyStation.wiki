@@ -7,10 +7,10 @@ _**If anything is unclear please let me know!**_
 
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 * [`/findmystation color [Color]`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-color-color)
-* [`/findmystation animation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands/_edit#findmystation-animation)
-  * [`/findmystation animation list`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands/_edit#findmystation-animation-list)
-  * [`/findmystation animation select <animation>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands/_edit#findmystation-animation-select-)
-  * [`/findmystation animation <toggle|enable|disable>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands/_edit#findmystation-animation-enabledisabletoggle)
+* [`/findmystation animation`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-animation)
+  * [`/findmystation animation list`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-animation-list)
+  * [`/findmystation animation select <animation>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-animation-select-)
+  * [`/findmystation animation <toggle|enable|disable>`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-animation-enabledisabletoggle)
 * [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-reload)
 
 ***

@@ -2,8 +2,10 @@
 _**If anything is unclear please let me know!**_
 ***
 
-The following block shows the default config.yml. It will be generated, if the file is not existing.
-<br/>Every section has its very own description above. 
+The following block shows the default config.yml. It will be generated, if the file is not existing.  
+Every section has its very own description above.
+
+After a change, simply reload the plugin with [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-reload).
 
 ```yml
 # This is the configuration file of the plugin. Everything should be self-explanatory

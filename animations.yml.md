@@ -2,8 +2,10 @@
 _**If anything is unclear please let me know!**_
 ***
 
-The following block shows the default animations.yml. It will be generated, if the file is not existing.
-<br/>The file generates with an defautl animation, where every section is commented
+The following block shows the default animations.yml. It will be generated, if the file is not existing.  
+The file generates with an defautl animation, where every section is commented
+
+After a change, simply reload the plugin with [`/findmystation reload`](https://github.com/CuzIm1Tigaaa/FindMyStation/wiki/Commands#findmystation-reload).
 
 ```yml
 # The following entry is just an example and can safely be deleted ;)
